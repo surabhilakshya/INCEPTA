@@ -1,0 +1,10 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/api/branches": "pages/api/branches.js",
+  "/admin": "pages/admin.js",
+  "/": "pages/index.js",
+  "/api/auth/logout": "pages/api/auth/logout.js",
+  "/api/auth/login": "pages/api/auth/login.js"
+}
